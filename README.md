@@ -21,6 +21,7 @@
 | [**Argun Tools**](https://github.com/argundev/argun-tools) | Görsel, PDF, metin ve geliştirici için 100 ücretsiz araç. Dosyaların cihazından çıkmaz. | [tools.argun.dev](https://tools.argun.dev) |
 | [**Argun Games**](https://github.com/argundev/argun-games) | Arcade, bulmaca, refleks ve masa: tarayıcıda 100 mini oyun. | [games.argun.dev](https://games.argun.dev) |
 | [**Argun Sound**](https://github.com/argundev/argun-sound) | Davul makinesi, synth, metronom, odak sesleri: 100 ses oyuncağı. | [sound.argun.dev](https://sound.argun.dev) |
+| [**Argun Focus**](https://github.com/argundev/argun-focus) | Pomodoro, nefes, planlama, zihin antrenmanı: 100 odak aracı. Hesap yok, takip yok. | [focus.argun.dev](https://focus.argun.dev) |
 
 ### ✨ Ayrıca
 
