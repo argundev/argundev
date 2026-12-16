@@ -7,7 +7,7 @@
 **Teknolojiyi sade Türkçeyle anlatıyor, tarayıcıda çalışan ücretsiz şeyler yapıyorum.**
 
 [![argun.dev](https://img.shields.io/badge/argun.dev-121212?style=for-the-badge&logoColor=FBEDE0)](https://argun.dev)
-[![Instagram](https://img.shields.io/badge/@argun.dev-FF4A1C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/argun.dev/)
+[![Instagram](https://img.shields.io/badge/Instagram-FF4A1C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/argun.dev/)
 [![Decoded](https://img.shields.io/badge/Decoded-FBEDE0?style=for-the-badge&logoColor=121212)](https://decoded.argun.dev)
 
 </div>
