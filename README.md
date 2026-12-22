@@ -1,35 +1,45 @@
 <div align="center">
 
+**English** · [Türkçe](README.tr.md)
+
+</div>
+
+<div align="center">
+
 <img src="assets/argun.png" width="140" alt="Argun" />
 
-# Merhaba, ben Argun 👋
+# Hi, I'm Argun 👋
 
-**Teknolojiyi sade Türkçeyle anlatıyor, tarayıcıda çalışan ücretsiz şeyler yapıyorum.**
+**I explain tech in plain English and build free things that run in your browser.**
 
-[![argun.dev](https://img.shields.io/badge/argun.dev-121212?style=for-the-badge&logoColor=FBEDE0)](https://argun.dev)
-[![Instagram](https://img.shields.io/badge/Instagram-FF4A1C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/argun.dev/)
-[![Decoded](https://img.shields.io/badge/Decoded-FBEDE0?style=for-the-badge&logoColor=121212)](https://decoded.argun.dev)
+[![argun.dev](https://img.shields.io/badge/argun.dev-121212?style=for-the-badge&logoColor=white)](https://argun.dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF4A1C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@hiargun)
+[![Instagram](https://img.shields.io/badge/Instagram-FF4A1C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dev.argun/)
+[![TikTok](https://img.shields.io/badge/TikTok-121212?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@hiargun)
+[![X](https://img.shields.io/badge/X-121212?style=for-the-badge&logo=x&logoColor=white)](https://x.com/hiargun)
+[![Decoded](https://img.shields.io/badge/Decoded-FBEDE0?style=for-the-badge&logoColor=121212)](https://decoded.argun.dev/en/)
 
 </div>
 
 ---
 
-### 🛠 Açık projeler
+### 🛠 Projects you can browse
 
-| Proje | Ne yapar? | Bağlantı |
+| Project | What it does | Link |
 |---|---|---|
-| [**Argun Tools**](https://github.com/argundev/argun-tools) | Görsel, PDF, metin ve geliştirici için 100 ücretsiz araç. Dosyaların cihazından çıkmaz. | [tools.argun.dev](https://tools.argun.dev) |
-| [**Argun Games**](https://github.com/argundev/argun-games) | Arcade, bulmaca, refleks ve masa: tarayıcıda 100 mini oyun. | [games.argun.dev](https://games.argun.dev) |
-| [**Argun Sound**](https://github.com/argundev/argun-sound) | Davul makinesi, synth, metronom, odak sesleri: 100 ses oyuncağı. | [sound.argun.dev](https://sound.argun.dev) |
-| [**Argun Focus**](https://github.com/argundev/argun-focus) | Pomodoro, nefes, planlama, zihin antrenmanı: 100 odak aracı. Hesap yok, takip yok. | [focus.argun.dev](https://focus.argun.dev) |
+| [**Argun Tools**](https://github.com/argundev/argun-tools) | 100 free tools for images, PDFs, text and code. Your files never leave your device. | [tools.argun.dev](https://tools.argun.dev) |
+| [**Argun Games**](https://github.com/argundev/argun-games) | Arcade, puzzle, reflex and board: 100 mini games in your browser. | [games.argun.dev](https://games.argun.dev) |
+| [**Argun Sound**](https://github.com/argundev/argun-sound) | Drum machine, synth, metronome, focus sounds: 100 sound toys. | [sound.argun.dev](https://sound.argun.dev) |
+| [**Argun Focus**](https://github.com/argundev/argun-focus) | Pomodoro, breathing, planning, mind training: 100 focus tools. No account, no tracking. | [focus.argun.dev](https://focus.argun.dev) |
 
-### ✨ Ayrıca
+### ✨ Also
 
-- **[Argun Coop](https://coop.argun.dev):** Okey, tavla ve 98 oyun daha. Oda aç, linki paylaş, birlikte oyna.
-- **[Decoded](https://decoded.argun.dev):** Teknolojiyi sade Türkçeyle çözen yazılar.
-- **[Instagram](https://www.instagram.com/argun.dev/):** Her gün bir teknoloji Reels'i.
+- **[Argun Coop](https://coop.argun.dev):** 100 games to play with friends. Open a room, share the link, play together.
+- **[Argun Arena](https://arena.argun.dev):** Draw a toy army and watch it go.
+- **[Argun Art](https://art.argun.dev):** 100 little artworks you can touch, paint and fold.
+- **[Decoded](https://decoded.argun.dev/en/):** Articles that explain tech in plain English.
 
-### 🧰 Kullandıklarım
+### 🧰 Built with
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=flat-square&logo=javascript)
 ![Node.js](https://img.shields.io/badge/Node.js-121212?style=flat-square&logo=nodedotjs)
@@ -43,5 +53,5 @@
 ---
 
 <div align="center">
-<sub>Tek gözlü, turuncu antenli. Teknolojiyi sökmeyi sever. 🟠</sub>
+<sub>One eye, orange antenna. Loves taking tech apart. 🟠</sub>
 </div>
